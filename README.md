@@ -2,11 +2,11 @@
 A simple banking API built with NestJS for managing accounts and transactions.
 
 ## Features
-- ✅ Account CRUD operations
-- ✅ Top up, withdraw, and transfer money
-- ✅ Transaction history
-- ✅ Search accounts and transactions
-- ✅ Swagger documentation
+- Account CRUD operations
+- Top up, withdraw, and transfer money
+- Transaction history
+- Search accounts and transactions
+- Swagger documentation
 
 ## Setup Instructions
 
@@ -23,7 +23,7 @@ npm run start:dev
 ## API Documentation
 
 ### Swagger UI (Interactive Documentation)
-After starting the server, access the interactive API documentation at:
+After starting the server, you can access the interactive API documentation at:
 ```
 http://localhost:3000/api
 ```
